@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upgrade Arena</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090914;color:white;font-family:Arial,sans-serif}
+header{padding:24px;text-align:center;border-bottom:1px solid #292044}
+.logo{font-size:30px;font-weight:900;color:#a879ff}
+main{max-width:600px;margin:35px auto;padding:20px}
+h1{text-align:center;font-size:30px}
+.subtitle{text-align:center;color:#aaa}
+.card{background:#171426;border:1px solid #39285d;border-radius:20px;padding:24px;margin-top:25px;text-align:center}
+.gift{font-size:65px;margin:15px}
+button{background:linear-gradient(90deg,#763cff,#b14cff);border:0;border-radius:12px;padding:16px;color:white;font-size:17px;font-weight:bold;width:100%;margin-top:15px}
+button:active{transform:scale(.97)}
+.chance{color:#b88cff;font-size:24px;font-weight:bold}
+nav{display:flex;justify-content:space-around;margin-top:25px;color:#aaa}
+</style>
+</head>
+<body>
+<header><div class="logo">⚡ UPGRADE ARENA</div></header>
+<main>
+<h1>Прокачай свой подарок</h1>
+<p class="subtitle">Твоя арена. Твои подарки. Твой шанс.</p>
+<div class="card">
+<div class="gift">🎁</div>
+<h2>Выбери подарок</h2>
+<p>Тестовый подарок</p>
+<div class="chance">75% шанс</div>
+<button onclick="upgrade()">⚡ UPGRADE</button>
+<p id="result">Готов к апгрейду?</p>
+</div>
+<div class="card">
+<h3>🎒 Мой инвентарь</h3>
+<p>Пока подарков нет</p>
+</div>
+<nav><span>Главная</span><span>Подарки</span><span>Профиль</span></nav>
+</main>
+<script>
+function upgrade(){
+let win=Math.random()<0.75;
+document.getElementById('result').textContent=
+win?'🎉 Успешный апгрейд! (ДЕМО)':'😢 Не получилось! (ДЕМО)';
+}
+</script>
+</body>
+</html>
